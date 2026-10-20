@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Adithya Junior College | Examination Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand-mark">SA</div>
+  <div class="brand-copy"><h1>SRI ADITHYA JUNIOR COLLEGE</h1><p>Intermediate Examination Portal</p></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+</header>
+<nav class="nav" id="mainNav">
+  <a href="#home" class="active">Home</a><a href="#login">Login</a><a href="#results">Results</a>
+  <a href="#notifications">Notifications</a><a href="#forms">Examination Forms</a><a href="#contact">Contact</a>
+</nav>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">STUDENT SERVICES • 2026–27</span>
+    <h2>Your academic journey,<br><em>all in one place.</em></h2>
+    <p>Access examination updates, results, hall-ticket information and academic details through the Sri Adithya Intermediate Portal.</p>
+    <div class="hero-actions"><a class="btn primary" href="#login">Student Login →</a><a class="btn ghost" href="#notifications">View Notifications</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="book book-one"></div><div class="book book-two"></div><div class="book book-three"></div><div class="art-label">LEARN · GROW · ACHIEVE</div></div>
+</section>
+<section class="notice-strip"><span class="live-dot"></span><strong>PORTAL NOTICE</strong><span>Demo portal: official results and announcements will appear here when configured by the college administrator.</span></section>
+<section class="section" id="services">
+  <div class="section-heading"><div><span class="eyebrow">QUICK ACCESS</span><h2>Student Services</h2></div><p>Important academic tools in one convenient dashboard.</p></div>
+  <div class="service-grid">
+    <a class="service-card" href="#results"><span class="service-icon">▤</span><h3>Examination Results</h3><p>Check first-year, second-year and supplementary result records.</p><b>Open results ↗</b></a>
+    <a class="service-card" href="#forms"><span class="service-icon">✎</span><h3>Exam Applications</h3><p>Review exam-form requirements and application status.</p><b>View forms ↗</b></a>
+    <a class="service-card" href="#notifications"><span class="service-icon">◷</span><h3>Notifications</h3><p>Find exam schedules, academic circulars and important updates.</p><b>See updates ↗</b></a>
+    <a class="service-card" href="#login"><span class="service-icon">▣</span><h3>Student Dashboard</h3><p>View subjects, attendance, internal marks and practical records.</p><b>Sign in ↗</b></a>
+  </div>
+</section>
+<section class="section tinted" id="login">
+  <div class="section-heading"><div><span class="eyebrow">SECURE ACCESS</span><h2>Portal Login</h2></div><p>Choose your portal role to continue.</p></div>
+  <div class="login-layout">
+    <div class="login-info"><div class="login-emblem">SA</div><h3>Welcome back.</h3><p>Students can access their academic information. Administrators can manage demo records and notices.</p><ul><li>✓ Intermediate-specific dashboard</li><li>✓ First Year & Second Year</li><li>✓ MPC, BiPC, CEC and HEC groups</li></ul><small>Demo credentials are provided in README.txt.</small></div>
+    <form class="login-form" id="loginForm">
+      <h3>Sign in to your account</h3><p class="muted">Enter your demo portal credentials.</p>
+      <label for="role">Login as</label><select id="role" required><option value="student">Student</option><option value="admin">Administrator</option></select>
+      <label for="username">Registration number / Username</label><input id="username" autocomplete="username" placeholder="e.g. SA2026001" required>
+      <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+      <button class="btn primary full" type="submit">Login securely →</button><p class="form-message" id="loginMessage" role="status"></p>
+      <p class="tiny">Prototype only: do not enter real or sensitive passwords.</p>
+    </form>
+  </div>
+</section>
+<section class="section" id="results">
+  <div class="section-heading"><div><span class="eyebrow">ACADEMIC RECORDS</span><h2>Examination Results</h2></div><p>Search demo results by registration number.</p></div>
+  <form class="search-row" id="resultForm"><input id="resultReg" placeholder="Enter registration number (e.g. SA2026001)" required><select id="resultYear"><option>First Year</option><option>Second Year</option></select><button class="btn primary" type="submit">Check Result</button></form>
+  <div id="resultOutput" class="result-output"><div class="empty-state">Your result search will appear here.</div></div>
+  <p class="disclaimer">Sample records are for demonstration only and are not official college results.</p>
+</section>
+<section class="section tinted" id="notifications">
+  <div class="section-heading"><div><span class="eyebrow">STAY INFORMED</span><h2>Notifications & Circulars</h2></div><p>Example announcements for the prototype portal.</p></div>
+  <div class="notice-list" id="noticeList">
+    <article class="notice-item"><span class="notice-date">ACADEMIC</span><div><h3>Academic calendar</h3><p>Academic calendar and class schedules will be published by the college office.</p></div><span class="tag">General</span></article>
+    <article class="notice-item"><span class="notice-date">EXAMS</span><div><h3>Examination timetable</h3><p>Check this section for first-year and second-year examination timetable updates.</p></div><span class="tag">Exams</span></article>
+    <article class="notice-item"><span class="notice-date">STUDENT</span><div><h3>Hall-ticket information</h3><p>Students should verify their name, group and examination details before exams.</p></div><span class="tag">Important</span></article>
+  </div>
+</section>
+<section class="section" id="forms">
+  <div class="section-heading"><div><span class="eyebrow">EXAMINATION CELL</span><h2>Examination Forms</h2></div><p>Use the form to create a demo exam application.</p></div>
+  <form class="application-form" id="examForm">
+    <div class="field"><label for="appName">Student name</label><input id="appName" required placeholder="Full name"></div>
+    <div class="field"><label for="appReg">Registration number</label><input id="appReg" required placeholder="e.g. SA2026001"></div>
+    <div class="field"><label for="appYear">Year</label><select id="appYear"><option>First Year</option><option>Second Year</option></select></div>
+    <div class="field"><label for="appGroup">Group</label><select id="appGroup"><option>MPC</option><option>BiPC</option><option>CEC</option><option>HEC</option></select></div>
+    <div class="field wide"><label for="appType">Application type</label><select id="appType"><option>Regular Examination</option><option>Supplementary Examination</option><option>Practical Examination</option></select></div>
+    <div class="field wide"><button class="btn primary" type="submit">Submit Demo Application →</button><p id="applicationMessage" class="form-message" role="status"></p></div>
+  </form>
+  <div class="feature-row"><div><span>01</span><h3>Hall-ticket details</h3><p>Student name, registration number, group, subjects and exam centre.</p></div><div><span>02</span><h3>Attendance & marks</h3><p>Attendance percentage, internal assessment and practical records.</p></div><div><span>03</span><h3>Student support</h3><p>Contact the college office for corrections or official documents.</p></div></div>
+</section>
+<section class="contact-section" id="contact"><div><span class="eyebrow">NEED HELP?</span><h2>Contact the College Office</h2><p>For official examination records, contact Sri Adithya Junior College directly.</p></div><div class="contact-card"><h3>Sri Adithya Junior College</h3><p>Intermediate Education · Andhra Pradesh</p><p>Email: <a href="mailto:college-office@example.com">college-office@example.com</a></p><small>Replace this placeholder with the college's verified contact details.</small></div></section>
+</main>
+<footer><div class="brand-mark small">SA</div><div><strong>Sri Adithya Junior College</strong><p>Intermediate Examination Portal</p></div><span>© 2026 · Prototype website</span></footer>
+<script src="js/app.js"></script>
+</body></html>
